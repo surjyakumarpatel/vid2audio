@@ -1,0 +1,15 @@
+{
+  "name": "Video to MP3 Converter",
+  "short_name": "Vid2Audio",
+  "start_url": "./Video%20to%20MP3%20Converter.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#000000",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/727/727245.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
